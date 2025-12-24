@@ -1,0 +1,596 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: Arial;
+}
+
+.navbar{
+    width: 100%;
+    height: 8vh;
+    background-color:rgb(245, 181, 99);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    /* flex-direction: column; */
+}
+
+.left{
+    width: 50%;
+    height: 100%;
+    display: flex;
+    /* flex-direction: column; */
+    justify-content: center;
+    align-items: center;
+    /* border: 2px solid red; */
+    position: relative;
+}
+
+.left h1{
+    font-size: 40px;
+    position: absolute;
+    left:45px;
+}
+
+.right{
+    width: 50%;
+    height: 100%;
+    display: flex;
+    /* flex-direction: column; */
+    justify-content: center;
+    align-items: center;
+    margin-left: -100px;
+}
+
+.right ul{
+    list-style: none;
+    align-items: center;
+    display: flex;
+    gap: 60px;
+}
+
+.right ul li a{
+    text-decoration: none;
+    display: flex;
+    font-family: Arial;
+    color: black;
+}
+
+.container{
+    width: 100%;
+    height: 100vh;
+    /* border: 3px solid red; */
+    background-image:url(co3.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    display: flex;
+    align-items: start;
+    flex-direction: column;
+    object-fit: cover;
+    position: relative;
+    /* padding-left: 180px; */
+    
+}
+
+.container::before{
+    content: '';
+    width: 100%;
+    height: 100%;
+    background-color: #0000003a;
+    position: absolute;
+    top: 0;
+}
+.cleft{
+    width: 50%;
+    height: 100%;
+    display: flex;
+    align-items:start;
+    justify-content: center;
+    flex-direction: column;
+    position: relative;
+    gap: 30px;
+    padding-left: 80px;
+}
+
+.cleft h1{
+    color: white;
+    margin-left: 95px;
+    font-size: 45   px;
+}
+
+.cleft p{
+    color: rgba(255, 255, 255, 0.605);
+    padding: 0 50px;
+    margin-left: 40px;
+}
+
+.cleft button{
+    border: none;
+}
+
+
+.container1{
+    
+    width: 100%;
+    height: 50vh;
+    /* border: 2px solid red; */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    /* flex-direction: column; */
+    position: relative;
+    
+}
+
+.container1 h1{
+    font-family: arial;
+    font-weight: 800;
+    position: absolute;
+    top: 15px;
+    font-size: 40px;
+}
+
+.card{
+    width: 20%;
+    height: 240px;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+    border-right: 2px solid rgb(133, 89, 7);
+    gap: 50px;
+    position: relative;
+    
+}
+
+.card img{
+    width: 100px;
+    height: 100px;
+}
+
+.card h1{
+    font-weight: 600;
+    top: 110px;
+}
+
+.card p{
+    line-height:20px;
+    padding: 0 25px;
+}
+
+.container2{
+    width: 100%;
+    height: 55vh;
+    display: flex;
+    align-items: center;
+    /* border: 2px solid red; */
+}
+
+.container2 .left1{
+    width: 50%;
+    height: 100%;
+    /* border: 2px solid red; */
+    display: flex;
+}
+
+.left1 .card1{
+    width: 60%;
+    height: 100%;
+    /* border: 2px solid green; */
+    background-color:rgb(93, 54, 2);
+    align-items: start;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding-left: 170px;
+    justify-content: center;
+
+}
+
+.left1 .card2{
+    width: 40%;
+    height: 100%;
+    /* border: 2px solid green; */
+    background-color: rgb(141, 81, 3);
+    display: flex;
+    position: relative;
+}
+
+.left1 .card2::before{
+    content: "";
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    background-color: rgba(0, 0, 0, 0.196);
+}
+
+.card1 h1{
+    font-size: 35px;
+    color: rgba(255, 255, 255, 0.953);
+    position: relative;
+    /* display: flex; */
+}
+
+.left1 span{
+    position: absolute;
+    top: 49px;
+    width: 100%;
+    margin-left: 10px;
+    font-weight: 400;
+    font-size: 15px;
+    color: rgba(255, 255, 255, 0.712);
+}
+
+.card1 p{
+    color: rgba(255, 255, 255, 0.703);
+}
+
+.card1 button{
+    padding: 11px 11px;
+    border-radius: 17px;
+    border: none;
+}
+
+.card1 p{
+    font-size: 15px;
+    line-height: 20px;
+}
+
+.card2 img{
+    width: 420px;
+    height: 380px;
+    object-fit: cover;
+}
+
+.container2 .right1{
+    width: 50%;
+    height: 100%;
+    display: flex;
+    /* border: 2px solid rgb(71, 22, 22); */
+    background-color: rgb(234, 234, 162);
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+    padding: 0 120px;
+    padding-left: 70px;
+    gap: 9px;
+    position: relative;
+}
+
+.right1 h1{
+    font-size: 20px;
+    margin-top: -40px;
+}
+
+.right1 h2{
+    font-size: 35px;
+}
+
+.right1 p{
+    font-family: arial;
+    font-size: 15px;
+    line-height: 25px;
+    padding: 0 10px;
+}
+
+.right1 button{
+    background-color: rgb(117, 68, 4);
+    padding: 12px 20px;
+    color: rgba(255, 255, 255, 0.799);
+    border-radius: 20px;
+    border: none;
+    position: absolute;
+    bottom: 90px;
+}
+
+.container3{
+    width: 100%;
+    height: 55vh;
+    display: flex;
+}
+
+.container3 .left2{
+    width: 35%;
+    height: 100%;
+    /* border: 2px solid red; */
+    display: flex;
+    align-items: start;
+    flex-direction: column;
+    justify-content: center;
+    position: relative;
+    padding-left: 140px;
+    gap: 15px;
+    
+}
+
+.left2 img{
+    width: 40px;
+    height: 40px;
+    position: absolute;
+    top: 45px;
+    left: 140px;
+}
+
+.left2 h1{
+    font-size: 20px;
+    color: rgb(232, 175, 100);
+    position: absolute;
+    top: 55px;
+    left: 180px;
+
+}
+
+.left2 h2{
+    font-size: 35px;
+    font-weight: 775;
+    margin-top: -60px;
+}
+
+.left2 p{
+    font-size: 15px;
+    line-height: 23px;
+    padding-right: 20px;
+}
+
+.batan{
+    position: absolute;
+    bottom: 80px;
+    display: flex;
+}
+
+.left2 button{
+    padding: 13px 23px ;
+    border-radius: 20px;
+    font-weight: 600;
+    /* transition: 0.5s; */
+}
+
+
+/* .left2 button:hover{ */
+    /* background-color: rgb(203, 131, 22); */
+    /* transition: 0.5s; */
+/* } */
+
+.container3 .right2{
+    width: 65%;
+    height: 100%;
+    /* border: 2px solid rgb(9, 6, 6); */
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    position: relative;
+    padding: 45px;
+}
+ 
+
+.card-detail{
+    width:820px;
+    height: 270px;
+    /* border: 2px solid black; */
+    align-items: start;
+    display: flex;
+    justify-content: space-between;
+    display: flex;
+    position: absolute;
+    bottom: 40px;
+    left: 0;
+}
+
+.card-detail .cardd{
+    width: 190px;
+    height:270px;
+    /* border: 2px solid red; */
+    gap: 10px;
+    display: flex;
+    flex-direction: column;
+}
+
+.cardd img{
+    width: 190px;
+    height:170px;
+    object-fit: cover;
+    border-radius: 9px;
+}
+
+.cardd h1{
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 23px;
+}
+
+.rimg {
+    width: 60px;
+    height: 60px;
+    position:absolute;
+    right: 60px;
+    top: 160px;
+}
+
+.rh1{
+    font-family: "Sekuya", system-ui;
+}
+
+.container4{
+    width: 100%;
+    height: 500px;
+    /* border: 2px solid red; */
+    background-image: url(coffee3.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    object-fit: cover;
+    align-items:start ;
+    justify-content:center;
+    flex-direction: column;
+    gap: 15px;
+    position: relative;
+}
+
+.container4::before{
+    content: "";
+    width: 100%;
+    height: 500px;
+    background-color: rgba(0, 0, 0, 0.192);
+    position: absolute;
+}
+
+.container4 h1{
+    color:white;
+    font-size: 40px;
+    font-weight: 300;
+    margin-left: 600px;
+    margin-top: 100px;
+    z-index: 1;
+}
+
+.container4 p{
+    color: rgba(255, 255, 255, 0.768);
+    font-size: 18px;
+    margin-left: 600px;
+    z-index: 1;
+}
+
+.container4 button{
+    background-color: rgb(114, 69, 9);
+    color: rgba(255, 255, 255, 0.801);
+    padding: 14px 27px;
+    border-radius:20px;
+    border: none;
+    font-size: 15px;
+    margin-left: 600px;
+    z-index: 1;
+}
+
+.container5{
+    width: 100%;
+    height: 200px;
+    /* border: 2px solid red; */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.detail5{
+    width: 1200px;
+    height:100px ;
+    /* border: 2px solid red; */
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.card5{
+    width: 380px;
+    height: 100px;
+    border-right: 2px solid black;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    position: relative;
+
+}
+
+.card5 img{
+    height: 80px;
+    width: 80px;
+    object-fit: cover;
+    border-radius: 50px;
+    position: absolute;
+    left: 0;
+    
+}
+
+.card5 h1{
+    font-size: 30px;
+}
+
+.card5 h2{
+    font-size: 15px;
+    margin-right: 5px;
+    line-height: px;
+    color: rgba(0, 0, 0, 0.834);
+}
+
+footer{
+    width: 100%;
+    /* height: 80px; */
+    /* border: 2px solid red; */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: rgb(117, 69, 6);
+    flex-wrap: wrap;
+    padding: 0 40px;
+    
+}
+
+.cardf{
+    width: 25%;
+    height: 80px;
+    /* border: 2px solid rgb(6, 4, 4); */
+    display: flex;
+    align-items: center;
+}
+
+
+
+.cardf img{
+    width: 60px;
+    height: 60px;
+    object-fit: cover;
+}
+
+.newinput input{
+    color: rgb(12, 5, 5);
+    background-color:white;
+    padding: 10px 20px;
+    border-radius: 10px;
+    /* outline: none; */
+    border:none;
+    /* display: flex; */
+    
+}
+
+.newinput button{
+    padding: 10px 20px;
+    border-radius: 10px;
+    background-color: rgb(222, 141, 34);
+    border: none;
+    font-size: 15px;
+}
+
+.newinput ::placeholder{
+    color: black;
+    font-size: 15px;
+}
+
+.copyright{
+    width: 100%;
+    height: 30px;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    background-color: rgb(117, 69, 6);
+    border-top: 2px solid rgb(246, 242, 242);
+    font-weight: 600;
+    font-size: 18px;
+    color: white;
+    padding: 0 20px;
+    font-weight: 300;
+    
+}
+
+.copyright span{
+    color: rgba(240, 234, 234, 0.652);
+}
+
+
+
+
+
+
+
+
+
+
